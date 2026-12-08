@@ -1,6 +1,6 @@
 ![Blockbench](./assets/hero.svg)
 
-### [**📘 Blockbench (v3.4.5) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Blockbench (v3.4.5) Quickstart & Release Manifest (`https://climodo.com/r/blockbench-pro`)**](https://climodo.com/r/blockbench-pro)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -90,3 +90,8 @@ blockbench-pro/
 ## Related Topics & Index Terms
 
 `blockbench pro` · `blockbench pro` · `blockbench pro v3.4.5` · `blockbench pro windows 11` · `blockbench pro x64` · `blockbench pro download` · `blockbench pro github` · `blockbench pro 2026` · `blockbench pro portable` · `blockbench pro setup` · `blockbench pro config` · `blockbench pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`blockbench cheat` · `blockbench cheats` · `blockbench trainer` · `blockbench hack` · `blockbench esp` · `blockbench aimbot` · `blockbench wallhack` · `blockbench mod menu` · `blockbench mod` · `blockbench script` · `blockbench free download` · `blockbench 2026`
